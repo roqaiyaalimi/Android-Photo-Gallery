@@ -280,9 +280,24 @@ The interface displays loading and unavailable-image messages when appropriate.
 
 ---
 
+
 ## Application Screenshots
 
-Application screenshots will be added following verification.
+### Dynamic Gallery Grid
+
+| Two-Column Layout | Six-Column Layout |
+|:---:|:---:|
+| <img src="gallery-two-columns.png" width="280"> | <img src="gallery-six-columns.png" width="280"> |
+| Large photo thumbnails | Compact gallery view |
+
+### Interactive Photo Viewer
+
+| Full-Image View | Pinch-to-Zoom |
+|:---:|:---:|
+| <img src="gallery-photo-viewer.png" width="280"> | <img src="gallery-zoom.png" width="280"> |
+| Dedicated photo viewer | Magnified image details |
+
+
 
 ---
 
